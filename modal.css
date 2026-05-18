@@ -1,0 +1,120 @@
+@font-face {
+    font-family: 'Montserrat';
+    font-style: normal;
+    font-weight: 100;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WRhyzbi.woff2) format('woff2');
+    unicode-range: U +0460 -052F, U +1C80 -1C8A, U +20B4, U +2DE0 -2DFF, U + A640-A69F, U + FE2E-FE2F;
+}
+
+dialog {
+  border: none;
+
+  background-color: #2b2d42;
+  border-radius: 1rem;
+  max-width: 880px;
+  width: 100%;
+  box-shadow: 0 10px 40px rgba(0,0,0,.2);
+}
+
+dialog::backdrop {
+  backdrop-filter: blur(4px);
+  background: rgba(0,0,0,.35);
+}
+
+#modalContainer {
+  width: 100%;
+  margin: auto;
+  /* background-color: aquamarine; */
+  position: relative;
+  --bs-font-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
+    margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+font-family: 'Montserrat', sans-serif;
+/* border: 1px solid #fff */
+ }
+
+#modalWindow {
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+  max-width: 800px;
+  width: 90%;
+  box-shadow: 0 10px 40px rgba(0,0,0,.2);
+  background-color: #2b2d42;
+  color: white;
+  margin: auto;
+  position: relative;
+
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 25px;
+    margin-bottom: 30px;
+    
+}
+
+#modalClose {
+  height: 30px;
+  line-height: 20px;
+  text-align: end;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+#modalTitle {
+  height: 80px;
+  border: 1px solid white;
+  display: grid;
+  grid-template-rows: 40px 20px;
+  justify-content: center;
+  align-items: center;
+
+  }
+
+#titremodal h2 {
+  margin: auto;
+}
+
+#modalDetail {
+  display: grid;
+  grid-template-columns: 15% auto;
+  grid-template-rows: auto;
+  /* border: 1px solid green; */
+}
+#modalDetail p {
+  color: white;
+}
+
+#icone {
+  background-color: #fff;
+  height: 70px;
+  width:80px;
+  border-radius: 50px;
+  text-align: center;
+  line-height: 80px;
+  vertical-align: center;
+  margin-top: 15px;
+  padding-top: 10px;
+  
+}
+#contenu {
+      align-self: center;
+     
+}
+
+#contenu p {
+      margin-bottom: 0px;
+    text-transform: none;
+    letter-spacing: 1px;
+    font: small-caption;
+    font-size: 1.05em;
+}
+
+.popicone {
+  height: 35px;
+  width: 35px;
+}
